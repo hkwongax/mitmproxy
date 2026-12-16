@@ -7,6 +7,8 @@
 
 ## Unreleased: mitmproxy next
 
+- Stop evaluating `block_list` rules after the first matching rule, fixing a crash when multiple `444` rules match the same flow.
+  ([#8673](https://github.com/mitmproxy/mitmproxy/pull/8673), @hkwongax)
 
 ## 15 December 2026: mitmproxy 12.3.2
 
